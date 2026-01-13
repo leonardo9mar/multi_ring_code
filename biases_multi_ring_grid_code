@@ -1,0 +1,25 @@
+IF_AHTAU_N:	idx=967,	tuple=(4,80),	linear=1568627 	 # Adaptation time constant
+IF_AHTHR_N:	idx=967,	tuple=(4,80),	linear=1568627 	 # Adaptation gain
+IF_AHW_P:	idx=0,	tuple=(0,0),	linear=0 	 # Adaptation weight
+IF_BUF_P:	idx=967,	tuple=(4,80),	linear=1568627 	 # V_mem monitoring filter
+IF_CASC_N:	idx=0,	tuple=(0,0),	linear=0 	 # Cascode (enable NMDA)
+IF_DC_P:	idx=0,	tuple=(0,0),	linear=0 	 # DC input level
+IF_NMDA_N:	idx=0,	tuple=(0,0),	linear=0 	 # NMDA mechanism enable
+IF_RFR_N:	idx=625,	tuple=(2,183),	linear=58847 	 # Refractory period (neuron)
+IF_TAU1_N:	idx=948,	tuple=(4,61),	linear=1196078 	 # Tau 1 (neuron time constant)
+IF_TAU2_N:	idx=0,	tuple=(0,0),	linear=0 	 # Tau 2 (neuron time constant)
+IF_THR_N:	idx=1101,	tuple=(4,214),	linear=4196078 	 # Neuron membrane voltage gain
+NPDPIE_TAU_F_P:	idx=658,	tuple=(2,216),	linear=69458 	 # AMPA synapse time constant
+NPDPIE_TAU_S_P:	idx=863,	tuple=(3,198),	linear=504705 	 # NMDA synapse time constant
+NPDPIE_THR_F_P:	idx=650,	tuple=(2,208),	linear=66886 	 # AMPA synapse gain
+NPDPIE_THR_S_P:	idx=871,	tuple=(3,206),	linear=525098 	 # NMDA synapse gain
+NPDPII_TAU_F_P:	idx=0,	tuple=(0,0),	linear=0 	 # GABA A synapse time constant
+NPDPII_TAU_S_P:	idx=675,	tuple=(2,233),	linear=74925 	 # GABA B synapse time constant
+NPDPII_THR_F_P:	idx=0,	tuple=(0,0),	linear=0 	 # GABA A synapse gain
+NPDPII_THR_S_P:	idx=693,	tuple=(2,251),	linear=80713 	 # GABA B synapse gain
+PS_WEIGHT_EXC_F_N:	idx=1418,	tuple=(6,83),	linear=104156862 	 # AMPA synapse weight
+PS_WEIGHT_EXC_S_N:	idx=1435,	tuple=(6,100),	linear=125490196 	 # NMDA synapse weight
+PS_WEIGHT_INH_F_N:	idx=0,	tuple=(0,0),	linear=0 	 # GABA A synapse weight
+PS_WEIGHT_INH_S_N:	idx=1298,	tuple=(5,187),	linear=29333333 	 # GABA B synapse weight
+PULSE_PWLK_P:	idx=993,	tuple=(4,106),	linear=2078431 	 # Spike pulse length
+R2R_P:	idx=750,	tuple=(3,85),	linear=216666 	 # R2R
